@@ -1,0 +1,9 @@
+Metric,Discounted,Non_Discounted
+Sample Size,5196,4798
+Mean Profit,$-6.66,$66.90
+Std Dev,$204.81,$257.06
+T-Statistic,-15.8786,-
+P-Value,0.00000000,-
+95% CI Lower,$-12.23,-
+95% CI Upper,$-1.09,-
+Decision,Reject H0,-
